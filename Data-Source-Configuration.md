@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
+</p>
+
 One entry in the config file for each data source. Depending on the data source, different parameters are required. The `mappings` parameter is the only one that is always needed.
 
 # Relational Databases
