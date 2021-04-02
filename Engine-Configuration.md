@@ -27,7 +27,7 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 ## MATERIALIZATION
 `chunksize`
 
-### MULTIPROCESSING
+## MULTIPROCESSING
 `number_of_processes`
 
 `process_start_method`
