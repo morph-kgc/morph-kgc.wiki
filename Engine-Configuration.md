@@ -4,7 +4,7 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 **`na_values`**
 
-**`coerce_float`
+**`coerce_float`**
 
 ## OUTPUT
 
@@ -36,6 +36,7 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 ## LOGS
 **`logging_level`**
+Sets the level of the logging messages to show.
 - Valid values: _DEBUG_, _INFO_, _WARNING_, _ERROR_, _CRITICAL_, _NOTSET_
 - Default value: _INFO_
 
