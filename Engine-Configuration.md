@@ -22,7 +22,8 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 **`mapping_partitions`**
 
-- Valid values: _GUESS_ or a string containing a subset of the following characters: _S_, _P_, _O_, _G_. E.g.: _PG_, S, SPOG
+Mapping part
+- Valid values: _GUESS_, empty (no value) or a string containing a subset of the following characters: _S_, _P_, _O_, _G_. E.g.: _PG_, _S_, _SPOG_
 - Default value: _GUESS_
 
 **`infer_sql_datatypes`**
