@@ -32,6 +32,11 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 **`process_start_method`**
 
+How to start new processes. This is only applies if multiprocessing is enabled. Options are platform dependent, you can find more information [here](https://docs.python.org/3/library/multiprocessing.html#multiprocessing-start-methods).
+
+- Valid values: _DEFAULT_, _SPAWN_, _FORK_, _FORKSERVER_
+- Default value: _DEFAULT_
+
 **`async`**
 
 ## LOGS
