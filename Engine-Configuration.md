@@ -4,19 +4,37 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 **`na_values`**
 
+- Default value: 
+
 **`coerce_float`**
+
+- Default value: 
 
 ## OUTPUT
 
 **`output_dir`**
 
+- Default value: 
+
 **`output_file`**
+
+- Default value: 
 
 **`output_format`**
 
+- Default value: 
+
+RDF serialization to use for output results.
+- Valid values: _NTRIPLES_, _NQUADS_
+- Default value: _NQUADS_
+
 **`clean_output_dir`**
 
+- Default value: 
+
 **`only_printable_characters`**
+
+- Default value: 
 
 ## MAPPINGS
 
@@ -28,8 +46,12 @@ Mapping partitioning criteria to use. Valid criterias are _S_ for subject, _P_ f
 
 **`infer_sql_datatypes`**
 
+- Default value: 
+
 ## MATERIALIZATION
 **`chunksize`**
+
+- Default value: 
 
 ## MULTIPROCESSING
 **`number_of_processes`**
@@ -45,6 +67,8 @@ How to start new processes. This is only applies if multiprocessing is enabled. 
 
 **`async`**
 
+- Default value: 
+
 ## LOGS
 **`logging_level`**
 
@@ -53,3 +77,5 @@ Sets the level of the logging messages to show.
 - Default value: _INFO_
 
 **`logs_file`**
+
+- Default value: 
