@@ -2,39 +2,41 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 ## INPUT
 
-`na_values`: .....
+**`na_values`**
 
-`coerce_float`: no
+**`coerce_float`
 
 ## OUTPUT
 
-`output_dir`
+**`output_dir`**
 
-`output_file`
+**`output_file`**
 
-`output_format`
+**`output_format`**
 
-`clean_output_dir`
+**`clean_output_dir`**
 
-`only_printable_characters`
+**`only_printable_characters`**
 
 ## MAPPINGS
 
-`mapping_partitions`
+**`mapping_partitions`**
 
-`infer_sql_datatypes`
+**`infer_sql_datatypes`**
 
 ## MATERIALIZATION
-`chunksize`
+**`chunksize`**
 
 ## MULTIPROCESSING
-`number_of_processes`
+**`number_of_processes`**
 
-`process_start_method`
+**`process_start_method`**
 
-`async`
+**`async`**
 
 ## LOGS
 **`logging_level`**
+- Valid values: DEBUG, INFO, WARNING, ERROR, CRITICAL, NOTSET
+- Default value: INFO
 
-`logs_file`
+**`logs_file`**
