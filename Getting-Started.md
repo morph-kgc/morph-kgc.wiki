@@ -1,6 +1,6 @@
 Morph-KGC can be runned ....
 
-# Pypi
+# PyPi
 
 # Docker
 
