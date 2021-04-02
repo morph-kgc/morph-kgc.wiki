@@ -30,6 +30,8 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 ## MULTIPROCESSING
 **`number_of_processes`**
 
+- Default value: _2 * number of CPUs in the system_
+
 **`process_start_method`**
 
 How to start new processes. This is only applies if multiprocessing is enabled. Options are platform dependent, you can find more information [here](https://docs.python.org/3/library/multiprocessing.html#multiprocessing-start-methods).
