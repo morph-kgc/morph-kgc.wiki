@@ -1,12 +1,12 @@
 Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config file. This section can be empty and Morph-KGC will use the default parameters values. The options that can be provided in the `CONFIGURATION` section are:
 
-### INPUT
+## INPUT
 
 `na_values`: .....
 
 `coerce_float`: no
 
-### OUTPUT
+## OUTPUT
 
 `output_dir`
 
@@ -18,13 +18,13 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 `only_printable_characters`
 
-### MAPPINGS
+## MAPPINGS
 
 `mapping_partitions`
 
 `infer_sql_datatypes`
 
-### MATERIALIZATION
+## MATERIALIZATION
 `chunksize`
 
 ### MULTIPROCESSING
