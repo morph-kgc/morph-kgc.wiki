@@ -4,25 +4,29 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 **`na_values`**
 
-- Default value: 
+Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are empty (no values) or a list of values separated by commas. The blank value can be specified with two commas together.
+
+- Default value: ,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan
 
 **`coerce_float`**
 
-- Default value: 
+Attempts to convert values of non-string, non-numeric objects to floating point. This applies only to input data sources that are relational databases.
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
+- Default value: _no_
 
 ## OUTPUT
 
 **`output_dir`**
 
-- Default value: 
+Directory containing the output RDF files.
+- Default value: `output`
 
 **`output_file`**
 
-- Default value: 
+File to write the results to. If it is empty (no value) then an independent output file is generated for each of the mapping partitions used.
+- Default value: `result`
 
 **`output_format`**
-
-- Default value: 
 
 RDF serialization to use for output results.
 - Valid values: _NTRIPLES_, _NQUADS_
@@ -30,11 +34,13 @@ RDF serialization to use for output results.
 
 **`clean_output_dir`**
 
-- Default value: 
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
+- Default value: _yes_
 
 **`only_printable_characters`**
 
-- Default value: 
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
+- Default value: _no_
 
 ## MAPPINGS
 
@@ -46,12 +52,13 @@ Mapping partitioning criteria to use. Valid criterias are _S_ for subject, _P_ f
 
 **`infer_sql_datatypes`**
 
-- Default value: 
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
+- Default value: _yes_
 
 ## MATERIALIZATION
 **`chunksize`**
 
-- Default value: 
+- Default value: 100000
 
 ## MULTIPROCESSING
 **`number_of_processes`**
@@ -60,14 +67,15 @@ Mapping partitioning criteria to use. Valid criterias are _S_ for subject, _P_ f
 
 **`process_start_method`**
 
-How to start new processes. This is only applies if multiprocessing is enabled. Options are platform dependent, you can find more information [here](https://docs.python.org/3/library/multiprocessing.html#multiprocessing-start-methods).
+How to start new processes. This only applies if multiprocessing is enabled. Options are platform dependent, you can find more information [here](https://docs.python.org/3/library/multiprocessing.html#multiprocessing-start-methods).
 
 - Valid values: _DEFAULT_, _SPAWN_, _FORK_, _FORKSERVER_
 - Default value: _DEFAULT_
 
 **`async`**
 
-- Default value: 
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
+- Default value: _no_
 
 ## LOGS
 **`logging_level`**
