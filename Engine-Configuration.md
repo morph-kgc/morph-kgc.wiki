@@ -3,19 +3,25 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 ## INPUT
 
 `na_values`: .....
+
 `coerce_float`: no
 
 ## OUTPUT
 
 `output_dir`
+
 `output_file`
+
 `output_format`
+
 `clean_output_dir`
+
 `only_printable_characters`
 
 # MAPPINGS
 
 `mapping_partitions`
+
 `infer_sql_datatypes`
 
 # MATERIALIZATION
@@ -23,9 +29,12 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 # MULTIPROCESSING
 `number_of_processes`
+
 `process_start_method`
+
 `async`
 
 # LOGS
 `logging_level`
+
 `logs_file`
