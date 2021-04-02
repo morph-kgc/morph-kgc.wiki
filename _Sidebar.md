@@ -2,3 +2,5 @@
 
 * [Engine](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration)
 * [Data Sources](https://github.com/oeg-upm/Morph-KGC/wiki/Data-Source-Configuration)
+
+**[[R2]RML conformance](https://github.com/oeg-upm/Morph-KGC/wiki/[R2]RML-conformance)**
