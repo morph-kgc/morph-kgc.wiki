@@ -1,0 +1,1 @@
+Morph-KGC is available under the [Apache 2.0](https://github.com/oeg-upm/Morph-KGC/blob/main/LICENSE).
