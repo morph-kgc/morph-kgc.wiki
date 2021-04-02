@@ -35,6 +35,6 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 `async`
 
 ## LOGS
-`logging_level`
+**`logging_level`**
 
 `logs_file`
