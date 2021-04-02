@@ -22,7 +22,7 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 **`mapping_partitions`**
 
-Mapping part
+Mapping partitioning criteria to use. Valid criterias are _S_ for subject, _P_ for predicate, _O_ for object and _G_ for graph. If no value is provided then no mapping partitions will be generated. If _GUESS_ is provided then Morph-KGC will infer which criterias can be applied to the mapping rules provided.
 - Valid values: _GUESS_, empty (no value) or a string containing a subset of the following characters: _S_, _P_, _O_, _G_. E.g.: _PG_, _S_, _SPOG_
 - Default value: _GUESS_
 
