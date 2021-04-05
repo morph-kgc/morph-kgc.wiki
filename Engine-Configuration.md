@@ -13,7 +13,7 @@ If specified, the values from the option `na_values` will be interpreted as _NUL
 
 **`na_values`**: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 
-Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are a list of values separated by commas. The default value (empty), will consider as _NULL_ empty strings.
+Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are a list of values separated by commas.
 
 - Default value: ,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan
 
