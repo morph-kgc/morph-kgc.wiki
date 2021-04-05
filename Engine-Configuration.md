@@ -8,7 +8,7 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 
 **`na_values`**
 
-Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are empty (no values) or a list of values separated by commas. The blank value can be specified with two commas together.
+Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are empty (no values) or a list of values separated by commas. The blank value can be specified with two commas together. If no value is to be used (even the empty value), this option should be removed or commented in the config file.
 
 - Default value: ,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan
 
