@@ -5,4 +5,4 @@
 
 **[[R2]RML conformance](https://github.com/oeg-upm/Morph-KGC/wiki/[R2]RML-conformance)**
 
-**[License](https://github.com/oeg-upm/Morph-KGC/wiki/License**
+**[License](https://github.com/oeg-upm/Morph-KGC/wiki/License)**
