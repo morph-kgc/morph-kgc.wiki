@@ -4,7 +4,7 @@
 * **[From Source]()**
 * **[Docker]()**
 
-**[Tutorial]()**
+**[Tutorial](https://github.com/oeg-upm/Morph-KGC/wiki/Tutorial)**
 
 **[Configuration](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration)**
 
@@ -14,3 +14,5 @@
 **[[R2]RML conformance](https://github.com/oeg-upm/Morph-KGC/wiki/[R2]RML-conformance)**
 
 **[License](https://github.com/oeg-upm/Morph-KGC/wiki/License)**
+
+**[Project using Morph-KGC]()**
