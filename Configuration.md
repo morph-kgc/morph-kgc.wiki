@@ -12,3 +12,30 @@ The configuration of Morph-KGC is via a config file. This file is divided in sec
 
 > Each input data source has its own section. This section must provide at least the path to the mapping files. Depending on the data format different parameters will be required. A complete guide for each accepted data format can be found [here](https://github.com/oeg-upm/Morph-KGC/wiki/Data-Source-Configuration).
 
+### Config file example
+
+[DEFAULT]
+main_dir: ../testing
+mappings_dir: ../testing/mappings
+
+
+[CONFIGURATION]``
+
+na_values=,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan
+
+output_dir=${main_dir}/output
+output_file=result
+output_format=nquads
+
+infer_sql_datatypes=yes
+
+
+[GTFS]
+source_type: MYSQL
+mappings: ${mappings_dir}/gtfs.rml.ttl
+user: root
+password: dba
+host: localhost
+port: 3306
+db: gtfs
+
