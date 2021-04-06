@@ -7,8 +7,10 @@ Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config f
 ## INPUT
 
 **`na_filter`**
+
 If specified, the values from the option `na_values` will be interpreted as _NULL_.
 
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _yes_
 
 **`na_values`**: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
