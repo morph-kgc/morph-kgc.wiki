@@ -2,7 +2,7 @@
 <img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
 </p>
 
-Morph-KGC execution can be tuned via the `CONFIGURATION` section in the config file. This section can be empty and Morph-KGC will use the default parameters values. The options that can be provided in the `CONFIGURATION` section are:
+Morph-KGC execution can be tuned via the `CONFIGURATION` section in the **config file**. This section can be empty and Morph-KGC will use the default parameters values. The options that can be provided in the `CONFIGURATION` section are:
 
 ## INPUT
 
