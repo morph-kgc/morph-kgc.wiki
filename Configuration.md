@@ -1,5 +1,6 @@
 The configuration of Morph-KGC is via a config file. This file is divided in sections. The possible sections are:
 
+```
 **`DEFAULT`**
 
 > Specifies variables that can be used in all other sections for>  convenience. For instance, you can set _mappings_dir: ../testing/mappings_ so that _mapping_dir_ can be used in the rest of sections.
@@ -38,4 +39,5 @@ password: dba
 host: localhost
 port: 3306
 db: gtfs
+```
 
