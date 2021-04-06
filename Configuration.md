@@ -1,4 +1,4 @@
-The configuration of Morph-KGC is via a config file. This file is divided in sections. The possible sections are:
+The configuration of Morph-KGC is done via a config file. This file is divided in sections. The possible sections are:
 
 **`DEFAULT`**
 
