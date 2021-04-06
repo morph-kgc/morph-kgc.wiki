@@ -14,6 +14,8 @@ The configuration of Morph-KGC is via a config file. This file is divided in sec
 
 ### Example config file
 
+Below is an example config file with one input relational source. In this case `GTFS` is the only data source section, but additional data sources can be considered by including more sections. [Here](https://github.com/oeg-upm/Morph-KGC/tree/main/examples) you can find additional config files examples that are more complete.
+
 ```
 [DEFAULT]
 main_dir: ../testing
@@ -28,7 +30,6 @@ output_file=result
 output_format=nquads
 
 infer_sql_datatypes=yes
-
 
 [GTFS]
 source_type: MYSQL
