@@ -2,6 +2,10 @@ The configuration of Morph-KGC is via a config file. This file is divided in sec
 
 - `DEFAULT`
 
+Specifies variables that can be used in all other sections for convenience.
+
+This section 
+
 - `CONFIGURATION`
 
 Contains the parameters to tune the execution of Morph-KGC. The complete list of parameters can he found [here](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration).
