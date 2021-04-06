@@ -1,6 +1,5 @@
 The configuration of Morph-KGC is via a config file. This file is divided in sections. The possible sections are:
 
-```
 **`DEFAULT`**
 
 > Specifies variables that can be used in all other sections for>  convenience. For instance, you can set _mappings_dir: ../testing/mappings_ so that _mapping_dir_ can be used in the rest of sections.
@@ -15,12 +14,12 @@ The configuration of Morph-KGC is via a config file. This file is divided in sec
 
 ### Config file example
 
+```
 [DEFAULT]
 main_dir: ../testing
 mappings_dir: ../testing/mappings
 
-
-[CONFIGURATION]``
+[CONFIGURATION]
 
 na_values=,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan
 
