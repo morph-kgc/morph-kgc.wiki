@@ -1,7 +1,7 @@
 **[Getting Started](https://github.com/oeg-upm/Morph-KGC/wiki/Getting-Started)**
 
 * **[PyPi](https://github.com/oeg-upm/Morph-KGC/wiki/Installing-via-PyPi)**
-* **[From Source]()**
+* **[From Source](https://github.com/oeg-upm/Morph-KGC/wiki/Installing-From-Source)**
 * **[Docker]()**
 
 **[Features](https://github.com/oeg-upm/Morph-KGC/wiki/Features)**
