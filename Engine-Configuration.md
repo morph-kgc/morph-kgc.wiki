@@ -25,6 +25,10 @@ Attempts to convert values of non-string, non-numeric objects to floating point 
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
+**`delimiter`**
+
+NOT IMPLEMENTED
+
 **`encoding`**
 
 NOT IMPLEMENTED
