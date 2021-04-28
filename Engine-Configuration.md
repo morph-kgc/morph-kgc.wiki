@@ -25,6 +25,10 @@ Attempts to convert values of non-string, non-numeric objects to floating point 
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
+**`encoding`**
+
+NOT IMPLEMENTED
+
 ## OUTPUT
 
 **`output_dir`**
@@ -52,6 +56,15 @@ RDF serialization to use for output results.
 
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
+
+**`materialize_default_graph`**
+
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
+- Default value: _no_
+
+**`output_method`**
+
+NOT IMPLEMENTED. By graph, by data source, all in one file, by mapping partition, by RDF class
 
 ## MAPPINGS
 
