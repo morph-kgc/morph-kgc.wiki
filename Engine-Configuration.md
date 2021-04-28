@@ -21,7 +21,7 @@ Set of values to be interpreted as _NULL_ when retrieving data from the input so
 
 **`coerce_float`**
 
-Attempts to convert values of non-string, non-numeric objects to floating point (e.g. _999.9999999999_ is read as _1000.0_). This applies only to input **RDB** data sources. 
+Attempts to convert values of non-string, non-numeric objects to floating point (e.g. _999.9999999999_ is read as _1000.0_). This applies only to **RDB** data sources. 
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
