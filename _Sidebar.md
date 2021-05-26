@@ -17,6 +17,6 @@
 
 **[License](https://github.com/oeg-upm/Morph-KGC/wiki/License)**
 
-**[Project using Morph-KGC](https://github.com/oeg-upm/Morph-KGC/wiki/Projects-using-Morph-KGC)**
+**[Projects using Morph-KGC](https://github.com/oeg-upm/Morph-KGC/wiki/Projects-using-Morph-KGC)**
 
 **[FAQ]()**
