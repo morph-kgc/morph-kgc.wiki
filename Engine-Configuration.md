@@ -48,8 +48,8 @@ File to write the results to. If it is empty (no value) then an independent outp
 **`output_format`**
 
 RDF serialization to use for output results.
-- Valid values: _NTRIPLES_, _NQUADS_
-- Default value: _NQUADS_
+- Valid values: _N-TRIPLES_, _N-QUADS_
+- Default value: _N-QUADS_
 
 **`clean_output_dir`**
 
