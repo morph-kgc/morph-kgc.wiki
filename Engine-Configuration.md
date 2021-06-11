@@ -74,7 +74,7 @@ NOT IMPLEMENTED. By graph, by data source, all in one file, by mapping partition
 
 **`mapping_partitions`**
 
-Mapping partitioning algorithm to use. .
+Mapping partitioning algorithm to use.
 - Valid values: _PARTIAL-AGGREGATIONS_, _NO-PARTITIONING_
 - Default value: _PARTIAL-AGGREGATIONS_
 
