@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
+</p>
+
 The configuration of Morph-KGC is done via a config file. This file is divided in sections. The possible sections are:
 
 **`DEFAULT`**
