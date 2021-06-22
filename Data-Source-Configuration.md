@@ -22,7 +22,7 @@ Next you can find specific information for each **`source_type`**.
 
 ## RDB
 
-This source type corresponds to **relational databases**. The supported engines are [MySQL](https://www.mysql.com/), [PostgreSQL](https://www.postgresql.org/), [Oracle](https://www.oracle.com/database/), [Microsoft SQL Server](https://www.microsoft.com/sql-server), [MariaDB](https://mariadb.org/), [SQLite](https://www.sqlite.org/index.html). It requires one additional parameter:
+This source type corresponds to **relational databases**. It requires one additional parameter:
 
 **`db_url`**
 
@@ -30,7 +30,7 @@ It is a URL that configures the database engines (username, password, hostname, 
 
 - Example: *dialect://username:password@host:port/database*
 
-To use relational databases it is neccessary to install the corresponding driver libraries. We recommend the following ones:
+To use relational databases it is neccessary to **install the corresponding driver libraries**. We recommend the following ones:
 
 - MySQL: [PyMySQL](https://pypi.org/project/PyMySQL/).
 - PostgreSQL: [psycopg2](https://pypi.org/project/psycopg2/).
