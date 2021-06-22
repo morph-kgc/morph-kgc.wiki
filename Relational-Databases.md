@@ -1,12 +1,11 @@
 ## Relational Databases
 
-Relational databases use **`RDB`** for the `source_type` parameter. They requires one additional parameter:
+Relational databases use **`RDB`** for the `source_type` parameter. They require one additional parameter:
 
 **`db_url`**
 
-It is a URL that configures the database engines (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create datase URLs.
-
-- Example: _dialect://username:password@host:port/database_
+>It is a URL that configures the database engines (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create datase URLs.
+>> Example: _dialect://username:password@host:port/database_
 
 To use relational databases it is neccessary to **install the driver libraries**. We recommend the following ones:
 
