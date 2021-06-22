@@ -17,7 +17,7 @@ If specified, the values from the option `na_values` will be interpreted as _NUL
 
 Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are a list of values separated by commas.
 
-- Default value: __,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan__
+- Default value: _,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan_
 
 **`coerce_float`**
 
