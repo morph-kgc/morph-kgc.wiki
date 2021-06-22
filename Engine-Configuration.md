@@ -17,7 +17,7 @@ If specified, the values from the option `na_values` will be interpreted as _NUL
 
 Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are a list of values separated by commas.
 
-- Default value: _,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan_
+- Default value: ,_#N/A_,_N/A_,_#N/A N/A_,_n/a_,_NA_,_<NA>_,_#NA_,_NULL_,null_,_NaN_,_nan_
 
 **`coerce_float`**
 
@@ -38,12 +38,12 @@ NOT IMPLEMENTED
 **`output_dir`**
 
 Directory containing the output RDF files.
-- Default value: `output`
+- Default value: _output_
 
 **`output_file`**
 
 File to write the results to. If it is empty (no value) then an independent output file is generated for each of the mapping partitions used.
-- Default value: `result`
+- Default value: _result_
 
 **`output_format`**
 
