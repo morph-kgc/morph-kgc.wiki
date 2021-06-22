@@ -15,7 +15,7 @@ To use relational databases it is neccessary to first **install the DBAPI driver
 - Oracle: [cx-Oracle](https://pypi.org/project/cx-Oracle/).
 - Microsoft SQL Server: [pyodbc](https://pypi.org/project/pyodbc/).
 - MariaDB: [PyMySQL](https://pypi.org/project/PyMySQL/).
-- SQLite: does not need additional libraries.
+- SQLite: does not need additional DBAPI driver.
 
 Morph-KGC relies on [SQLAlchemy](https://www.sqlalchemy.org/). Many DBAPI drivers are supported, you can check the full list [here](https://docs.sqlalchemy.org/en/14/dialects/index.html#included-dialects).
 
