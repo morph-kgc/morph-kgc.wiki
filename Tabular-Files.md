@@ -6,8 +6,6 @@ The tabular formats are [CSV](https://en.wikipedia.org/wiki/Comma-separated_valu
 
 **`file_path`**
 
-Specifies the local path or URL of the data file. It is **optional** since it can be provided within the mapping file. If it is provided it will override the local path or URL provided in the mapping files.
+Specifies the **local** path or **URL** of the data file. It is **optional** since it can be provided within the mapping file. If it is provided it will override the local path or URL provided in the mapping files.
 
-A **local** file path or a **URL** are valid.
-
-CSV & TSV support compressed files. Files are decompressed _on-the-fly_. Compression format is automatically inferred.
+CSV & TSV support **compressed** files. Files are decompressed _on-the-fly_. Compression format is automatically inferred.
