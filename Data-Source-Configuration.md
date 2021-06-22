@@ -7,7 +7,7 @@ One entry in the config file for each data source. Depending on the data source,
 # Relational Databases
 [Database URLs](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls)
 
-Morph-KGC is **case sensitive** for SQL identifiers. This means that column and table names in the mappings must be the same than in the database. This is because Morph-KGC uses enclosing characters for identifiers in the queries to avoid problems with reserved words.
+Morph-KGC is **case sensitive** regarding SQL identifiers. This means that column and table names in the mappings must be the same than in the database. This is because Morph-KGC uses enclosing characters for identifiers in the queries to avoid problems with reserved words.
 
 # CSV 
 
