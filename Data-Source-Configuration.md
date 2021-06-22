@@ -2,7 +2,7 @@
 <img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
 </p>
 
-One entry in the config file for each data source. There are two parameters in each entry that are always requiered:
+One entry in the config file for each data source. There are two parameters in each entry that are always required:
 
 **`mappings`**
 
@@ -16,7 +16,7 @@ To specify the mapping file(s) for the data source. There are three options for 
 
 To indicate the data source format of the data source.
 
-- Valid values: `RDB`, `CSV`, `TSV`, `PARQUET`, `FEATHER`, `ORC`, `STATA`, `SAS`, `SPSS`.
+- Valid values: _RDB_, _CSV_, _TSV_, _PARQUET_, _FEATHER_, _ORC_, _STATA_, _SAS_, _SPSS_.
 
 Next you can find specific information for each **`source_type`**.
 
@@ -28,7 +28,7 @@ This source type corresponds to **relational databases**. It requires one additi
 
 It is a URL that configures the database engines (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create datase URLs.
 
-- Example: *dialect://username:password@host:port/database*
+- Example: _dialect://username:password@host:port/database_
 
 To use relational databases it is neccessary to **install the driver libraries**. We recommend the following ones:
 
