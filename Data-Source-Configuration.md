@@ -30,7 +30,7 @@ It is a URL that configures the database engines (username, password, hostname, 
 
 - Example: *dialect://username:password@host:port/database*
 
-To use relational databases it is neccessary to **install the corresponding driver libraries**. We recommend the following ones:
+To use relational databases it is neccessary to **install the driver libraries**. We recommend the following ones:
 
 - MySQL: [PyMySQL](https://pypi.org/project/PyMySQL/).
 - PostgreSQL: [psycopg2](https://pypi.org/project/psycopg2/).
