@@ -39,7 +39,7 @@ To use relational databases it is neccessary to **install the driver libraries**
 - MariaDB: [PyMySQL](https://pypi.org/project/PyMySQL/).
 - SQLite: does not need additional libraries.
 
-Morph-KGC is **case sensitive** regarding SQL identifiers. This means that column and table names in the mappings must be the same than in the database (no matter if the mapping uses [delimited SQL identifiers](https://www.w3.org/2001/sw/rdb2rdf/r2rml/#dfn-sql-identifier)). This is because Morph-KGC uses enclosing characters for identifiers in the queries to avoid problems with reserved words.
+Morph-KGC is **case sensitive** regarding **SQL identifiers**. This means that column and table names in the mappings must be the same than in the database (no matter if the mapping uses [delimited SQL identifiers](https://www.w3.org/2001/sw/rdb2rdf/r2rml/#dfn-sql-identifier)). This is because Morph-KGC uses enclosing characters for identifiers in the queries to avoid problems with reserved words.
 
 ## CSV & TSV
 
