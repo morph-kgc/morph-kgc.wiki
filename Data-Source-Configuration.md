@@ -20,12 +20,17 @@ To indicate the data source format of the data source.
 
 Next you can find specific information for each **`source_type`**.
 
-## `RDB`
-[Database URLs](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls)
+## RDB
+
+This source type corresponds to **relational databases**. The supported engines are [MySQL](https://www.mysql.com/), [PostgreSQL](https://www.postgresql.org/), [Oracle](https://www.oracle.com/database/), [Microsoft SQL Server](https://www.microsoft.com/sql-server), [MariaDB](https://mariadb.org/), [SQLite](https://www.sqlite.org/index.html). It requires one additional parameter:
+
+**`db_url`**
+
+It is a URL that configures the database engines (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create datase URLs.
 
 Morph-KGC is **case sensitive** regarding SQL identifiers. This means that column and table names in the mappings must be the same than in the database (no matter if the mapping uses [delimited SQL identifiers](https://www.w3.org/2001/sw/rdb2rdf/r2rml/#dfn-sql-identifier)). This is because Morph-KGC uses enclosing characters for identifiers in the queries to avoid problems with reserved words.
 
-## `CSV` & `TSV`
+## CSV & TSV
 
 - It supports local files or file **URLs**.
 - It also supports **compressed** files. Decompression is done *on-the-fly*. Compression format is automatically inferred.
