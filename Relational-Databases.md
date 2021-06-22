@@ -6,9 +6,9 @@ Relational databases use **`RDB`** for the `source_type` parameter. The supporte
 
 **`db_url`**
 
-It is a URL that configures the database engine (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create the datase URLs.
+>It is a URL that configures the database engine (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create the datase URLs.
 
-- Example: _dialect+driver://username:password@host:port/database_
+>> Example: _dialect+driver://username:password@host:port/database_
 
 To use relational databases it is neccessary to first **install the DBAPI driver**. We recommend the following ones:
 
