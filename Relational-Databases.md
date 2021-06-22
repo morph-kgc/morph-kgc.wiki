@@ -17,6 +17,6 @@ To use relational databases it is neccessary to first **install the DBAPI driver
 - MariaDB: [PyMySQL](https://pypi.org/project/PyMySQL/).
 - SQLite: does not need additional libraries.
 
-Morph-KGC relies on [SQLAlchemy](). Many DBAPI drivers are supported, you can check the full list [here](https://docs.sqlalchemy.org/en/14/dialects/index.html#included-dialects).
+Morph-KGC relies on [SQLAlchemy](https://www.sqlalchemy.org/). Many DBAPI drivers are supported, you can check the full list [here](https://docs.sqlalchemy.org/en/14/dialects/index.html#included-dialects).
 
 Morph-KGC is **case sensitive** regarding **SQL identifiers**. This means that column and table names in the mappings must be the same than in the database (no matter if the mapping uses [delimited SQL identifiers](https://www.w3.org/2001/sw/rdb2rdf/r2rml/#dfn-sql-identifier)). This is because Morph-KGC uses enclosing characters for identifiers in the queries to avoid problems with reserved words.
