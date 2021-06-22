@@ -11,6 +11,7 @@
 - **[Engine](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration)**
 - **[Data Sources](https://github.com/oeg-upm/Morph-KGC/wiki/Data-Source-Configuration)**
   - **[Relational Databases](https://github.com/oeg-upm/Morph-KGC/wiki/Relational-Databases)**
+  - **[Tabular Files](https://github.com/oeg-upm/Morph-KGC/wiki/Tabular-Files)**
 
 ## [[R2]RML conformance](https://github.com/oeg-upm/Morph-KGC/wiki/[R2]RML-conformance)
 
