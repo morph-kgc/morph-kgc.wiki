@@ -13,6 +13,6 @@ Morph-KGC is **case sensitive** regarding SQL identifiers. This means that colum
 
 ## CSV & TSV
 
-- It supports local files or file URLs.
-- It also supports compressed files. Decompression is done __on-the-fly__. Compression format is automatically inferred.
+- It supports local files or file **URLs**.
+- It also supports **compressed** files. Decompression is done __on-the-fly__. Compression format is automatically inferred.
 
