@@ -2,7 +2,7 @@
 <img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
 </p>
 
-Relational databases use **`RDB`** for the `source_type` parameter. They require one additional parameter:
+Relational databases use **`RDB`** for the `source_type` parameter. The supported engines are [MySQL](https://www.mysql.com/), [PostgreSQL](https://www.postgresql.org/), [Oracle](https://www.oracle.com/database/), [Microsoft SQL Server](https://www.microsoft.com/sql-server), [MariaDB](https://mariadb.org/), [SQLite](https://www.sqlite.org/index.html). They require one additional parameter:
 
 **`db_url`**
 
