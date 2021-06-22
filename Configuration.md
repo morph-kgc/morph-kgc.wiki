@@ -6,7 +6,7 @@ The configuration of Morph-KGC is done via a config file. This file is divided i
 
 **`CONFIGURATION`**
 
-> Contains the parameters that tune the execution of Morph-KGC. The complete list of parameters can he found [here](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration).
+> Contains the parameters that tune the execution of Morph-KGC. The full list of parameters can he found [here](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration).
 
 **One section for each `DATA SOURCE`**
 
