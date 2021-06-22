@@ -16,12 +16,4 @@ To specify the mapping file(s) for the data source. There are three options for 
 
 To indicate the data source format of the data source.
 
-- Valid values: _RDB_, _CSV_, _TSV_, _PARQUET_, _FEATHER_, _ORC_, _STATA_, _SAS_, _SPSS_.
-
-Next you can find specific information for each **`source_type`**.
-
-## CSV & TSV
-
-- It supports local files or file **URLs**.
-- It also supports **compressed** files. Decompression is done *on-the-fly*. Compression format is automatically inferred.
-
+- Valid values: _RDB_, _CSV_, _TSV_, _PARQUET_, _FEATHER_, _ORC_, _STATA_, _SAS_, _SPSS_
