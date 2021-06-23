@@ -18,4 +18,8 @@ Indicates the tabular data format. It is **optional** since it can also be speci
 
 Specifies the **local** path or **URL** of the data file. It is **optional** since it can be provided within the mapping file with _rml:source_. If it is provided it will override the local path or URL provided in the mapping files.
 
+
+***
+
+
 CSV & TSV support **compressed** files (gzip, bz2, zip, xz). Files are decompressed _on-the-fly_. Compression format is automatically inferred.
