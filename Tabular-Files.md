@@ -4,6 +4,10 @@
 
 The tabular formats are [CSV](https://en.wikipedia.org/wiki/Comma-separated_values), [TSV](https://en.wikipedia.org/wiki/Tab-separated_values), [Parquet](https://parquet.apache.org/documentation/latest/), [Feather](https://arrow.apache.org/docs/python/feather.html), [ORC](https://orc.apache.org/), [Stata](https://www.stata.com/), [SAS](https://www.sas.com), [SPSS](https://www.ibm.com/analytics/spss-statistics-software). They accept the following optional parameters:
 
+
+***
+
+
 **`source_type`**
 
 Indicates the tabular data format. It is **optional** since it can also be specified within the mapping files with _rml:referenceFormulation_ (e.g. _rml:referenceFormulation ql:PARQUET_ to use PARQUET). If it is provided it will override the reference formulation provided in the mapping files.
