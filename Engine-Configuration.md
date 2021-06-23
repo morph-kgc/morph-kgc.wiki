@@ -75,7 +75,7 @@ Size of the chunks in which data is processed. Chunk processing is not supported
 
 ## MULTIPROCESSING
 **`number_of_processes`**
-The number of processes to use. If _1_, multiprocessing is not used. 
+The number of processes to use. If _1_, multiprocessing is disabled.
 - Default value: _2 * number of CPUs in the system_
 
 **`process_start_method`**
