@@ -4,6 +4,10 @@
 
 Relational databases use **`RDB`** for the `source_type` parameter. The supported engines are [MySQL](https://www.mysql.com/), [PostgreSQL](https://www.postgresql.org/), [Oracle](https://www.oracle.com/database/), [Microsoft SQL Server](https://www.microsoft.com/sql-server), [MariaDB](https://mariadb.org/), [SQLite](https://www.sqlite.org/index.html). The additional parameters required are:
 
+
+***
+
+
 **`db_url`**
 
 It is a URL that configures the database engine (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create the datase URLs.
@@ -15,6 +19,10 @@ It is a URL that configures the database engine (username, password, hostname, d
 To indicate that the data source is a relational database. It is **optional**, since by providing `db_url` Morph-KGC already assumes the data source type is _RDB_.
 
 - Valid value: _RDB_
+
+
+***
+
 
 To use relational databases it is neccessary to first **install the DBAPI driver**. We recommend the following ones:
 
