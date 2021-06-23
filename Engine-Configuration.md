@@ -6,8 +6,6 @@ Morph-KGC execution can be tuned via the **`CONFIGURATION`** section in the **co
 
 ## INPUT
 
-***
-
 **`na_filter`**
 
 If specified, the values from the option `na_values` will be interpreted as _NULL_.
@@ -30,8 +28,6 @@ Attempts to convert values of non-string, non-numeric objects to floating point 
 ***
 
 ## OUTPUT
-
-***
 
 **`output_dir`**
 
@@ -68,6 +64,8 @@ RDF serialization to use for output results.
 
 NOT IMPLEMENTED. By graph, by data source, all in one file, by mapping partition, by RDF class
 
+***
+
 ## MAPPINGS
 
 **`mapping_partitions`**
@@ -81,10 +79,14 @@ Mapping partitioning algorithm to use. Mapping partitioning can also be disabled
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _yes_
 
+***
+
 ## MATERIALIZATION
 **`chunksize`**
 
 - Default value: 100000
+
+***
 
 ## MULTIPROCESSING
 **`number_of_processes`**
@@ -103,6 +105,8 @@ How to start new processes. This only applies if multiprocessing is enabled. Opt
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
+***
+
 ## LOGS
 **`logging_level`**
 
@@ -113,3 +117,5 @@ Sets the level of the logging messages to show.
 **`logs_file`**
 
 - Default value: 
+
+***
