@@ -4,9 +4,7 @@
 
 The configuration of Morph-KGC is done via a config file. This file is divided in sections. The possible sections are:
 
-
 ***
-
 
 **`CONFIGURATION`**
 
@@ -20,9 +18,7 @@ The configuration of Morph-KGC is done via a config file. This file is divided i
 
 - Specifies variables that can be used in all other sections for  convenience. For instance, you can set _mappings_dir: ../testing/mappings_ so that _mapping_dir_ can be used in the rest of sections.
 
-
 ***
-
 
 ### Example config file
 
