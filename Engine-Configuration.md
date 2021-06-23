@@ -84,6 +84,8 @@ Mapping partitioning algorithm to use. Mapping partitioning can also be disabled
 ## MATERIALIZATION
 **`chunksize`**
 
+Size of the chunks in which data is processed. Chunk processing is not supported for PARQUET, FEATHER, ORC and SPSS formats, for which chunksize will be ignored.
+
 - Default value: 100000
 
 ***
