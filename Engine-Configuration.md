@@ -64,7 +64,7 @@ NOT IMPLEMENTED. By graph, by data source, all in one file, by mapping partition
 ***
 
 ## MAPPINGS
-**`mapping_partitions`**
+**`mapping_partition`**
 
 Mapping partitioning algorithm to use. Mapping partitioning can also be disabled.
 - Valid values: _PARTIAL-AGGREGATIONS_, _MAXIMAL_, _no_, _false_, _off_, _0_
