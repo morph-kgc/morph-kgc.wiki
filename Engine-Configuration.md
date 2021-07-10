@@ -17,12 +17,6 @@ Set of values to be interpreted as _NULL_ when retrieving data from the input so
 
 - Default value: ,_#N/A_,_N/A_,_#N/A N/A_,_n/a_,_NA_,_<NA>_,_#NA_,_NULL_,null_,_NaN_,_nan_
 
-**`coerce_float`**
-
-Attempts to convert values of non-string, non-numeric objects to floating point (e.g. _999.9999999999_ is read as _1000.0_). This applies only to **RDB** data sources. 
-- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
-- Default value: _no_
-
 ***
 
 ## OUTPUT
