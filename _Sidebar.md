@@ -13,10 +13,10 @@
   - **[Relational Databases](https://github.com/oeg-upm/Morph-KGC/wiki/Relational-Databases)**
   - **[Tabular Files](https://github.com/oeg-upm/Morph-KGC/wiki/Tabular-Files)**
 
-## [[R2]RML conformance](https://github.com/oeg-upm/Morph-KGC/wiki/[R2]RML-conformance)
-
-## [License](https://github.com/oeg-upm/Morph-KGC/wiki/License)
+## [Academic Publications](https://github.com/oeg-upm/Morph-KGC/wiki/Academic-Publications)
 
 ## [Projects using Morph-KGC](https://github.com/oeg-upm/Morph-KGC/wiki/Projects-using-Morph-KGC)
+
+## [License](https://github.com/oeg-upm/Morph-KGC/wiki/License)
 
 ## [FAQ]()
