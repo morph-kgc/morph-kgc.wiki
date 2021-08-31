@@ -40,12 +40,8 @@ output_format=nquads
 infer_sql_datatypes=yes
 
 [GTFS]
-source_type: MYSQL
-mappings: ${mappings_dir}/gtfs.rml.ttl
-user: root
-password: dba
-host: localhost
-port: 3306
-db: gtfs
+source_type: RDB
+mappings: ${mappings_dir}/rml_mappings.ttl
+db_url: mysql+pymysql://root:dba@localhost:3306/db_name
 ```
 
