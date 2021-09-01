@@ -15,7 +15,7 @@ If specified, the values from the option `na_values` will be interpreted as _NUL
 
 Set of values to be interpreted as _NULL_ when retrieving data from the input sources. The valid values are a list of values separated by commas.
 
-- Default value: ,_#N/A_,_N/A_,_#N/A N/A_,_n/a_,_NA_,_<NA>_,_#NA_,_NULL_,_null_,_NaN_,_nan_
+- Default value: ,_#N/A_,_N/A_,_#N/A N/A_,_n/a_,_NA_,_\<NA\>_,_#NA_,_NULL_,_null_,_NaN_,_nan_
 
 ***
 
