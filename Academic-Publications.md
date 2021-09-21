@@ -2,7 +2,7 @@
 <img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
 </p>
 
-- Arenas-Guerrero, Julián, et al. "Morph-KGC: Scalable Knowledge Graph Construction with Mapping Partitions" Semantic Web (2021). [Read here](). Cite as:
+- Arenas-Guerrero, Julián, et al. "Morph-KGC: Scalable Knowledge Graph Construction with Mapping Partitions (submission)" Semantic Web (2021). [Read here](). Cite as:
 
 ```bib
 @article{arenas2021Morph,
