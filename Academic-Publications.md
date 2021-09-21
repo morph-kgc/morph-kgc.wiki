@@ -6,7 +6,7 @@
 
 ```bib
 @article{arenas2021Morph,
-  title = {{Morph-KGC: Scalable Knowledge Graph Construction with Mapping Partitions}},
+  title = {{Morph-KGC: Scalable Knowledge Graph Construction with Mapping Partitions (submission)}},
   author = {Arenas-Guerrero, Juli{\'a}n and Chaves-Fraga, David and Toledo, Jhon and P{\'e}rez-Hern{\'a}ndez, Mar{\'\i}a S and Corcho, Oscar},
   journal = {Semantic Web},
   year = {2021},
