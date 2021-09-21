@@ -3,3 +3,21 @@
 </p>
 
 Welcome to the Morph-KGC wiki!
+
+## Table of Contents
+
+**[Getting Started](https://github.com/oeg-upm/Morph-KGC/wiki/Getting-Started)**
+
+**[Configuration](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration)**
+- **[Engine](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration)**
+- **[Data Sources](https://github.com/oeg-upm/Morph-KGC/wiki/Data-Source-Configuration)**
+  - [Relational Databases](https://github.com/oeg-upm/Morph-KGC/wiki/Relational-Databases)
+  - [Tabular Files](https://github.com/oeg-upm/Morph-KGC/wiki/Tabular-Files)
+
+**[Tutorial](https://github.com/oeg-upm/Morph-KGC/wiki/Tutorial)**
+
+**[Features](https://github.com/oeg-upm/Morph-KGC/wiki/Features)**
+
+**[Academic Publications](https://github.com/oeg-upm/Morph-KGC/wiki/Academic-Publications)**
+
+**[License](https://github.com/oeg-upm/Morph-KGC/wiki/License)**
