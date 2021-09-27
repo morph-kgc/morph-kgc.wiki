@@ -2,22 +2,39 @@
 <img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
 </p>
 
-Morph-KGC can be runned ....
-
-## PyPi
-
-Brief Description.
-
-More details on how to install and run Morph-KGC as a library can be found [here](https://github.com/oeg-upm/Morph-KGC/wiki/Installing-via-PyPi).
-
-## Docker
-
-Brief Description.
-
-More details on how to use Morph-KGC with Docker can be found [here](https://github.com/oeg-upm/Morph-KGC/wiki/Using-As-A-Docker-Container).
+In the following you can find different options tu run Morph-KGC. [Here](https://github.com/oeg-upm/Morph-KGC/tree/main/examples) you can find example configuration files. If you are using relational databases, you may need to install additional libraries, chck [here](https://github.com/oeg-upm/Morph-KGC/wiki/Relational-Databases).
 
 ## From Source
 
-Brief Description.
+Clone this repository:
+```
+git clone https://github.com/oeg-upm/Morph-KGC.git
+```
 
-More details on how to install Morph-KGC from source can be found [here](https://github.com/oeg-upm/Morph-KGC/wiki/Installing-From-Source).
+Access the directory of the repository:
+```
+cd Morph-KGC
+```
+
+Install the necessary libraries:
+```
+pip3 install -r requirements.txt
+```
+
+Access the directory with the source code:
+```
+cd morph-kgc
+```
+
+Run the the main script passing the configuration file:
+```
+python3 morph_kgc.py config.ini
+```
+
+## PyPi
+
+**Soon!**
+
+## Docker
+
+**Soon!**
