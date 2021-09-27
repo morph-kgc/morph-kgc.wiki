@@ -2,7 +2,7 @@
 <img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
 </p>
 
-One section in the config file for each data source. There is one parameter in the section that is always **required**:
+One section in the configuration file for each data source. There is one parameter in the section that is always **required**:
 
 
 ***
