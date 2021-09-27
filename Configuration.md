@@ -21,9 +21,9 @@ For instance, you can set _mappings_dir: ../testing/mappings_ so that _mapping_d
 
 ***
 
-### Example config file
+### Example configuration file
 
-Below is an example config file with one input relational source. In this case `DataSource1` is the only data source section, but additional data sources can be considered by including more sections. [Here](https://github.com/oeg-upm/Morph-KGC/tree/main/examples) you can find additional config files examples that are more complete.
+Below is an example configuration file with one input relational source. In this case `DataSource1` is the only data source section, but additional data sources can be considered by including more sections. [Here](https://github.com/oeg-upm/Morph-KGC/tree/main/examples) you can find additional configuration files examples that are more complete.
 
 ```
 [DEFAULT]
