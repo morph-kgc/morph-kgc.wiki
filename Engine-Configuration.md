@@ -36,18 +36,21 @@ RDF serialization to use for output results.
 - Valid values: _N-TRIPLES_, _N-QUADS_
 - Default value: _N-QUADS_
 
+**`materialize_default_graph`**
+
+Whether to generate *rr:defaultGraph* when N-QUADS is selected as the output serialization option.
+- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
+- Default value: _no_
+
 **`clean_output_dir`**
 
+Whether to remove everything from *output_dir* before starting with materialization.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _yes_
 
 **`only_printable_characters`**
 
-- Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
-- Default value: _no_
-
-**`materialize_default_graph`**
-
+Whether to remove characters in the genarated RDF that are not printable.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
