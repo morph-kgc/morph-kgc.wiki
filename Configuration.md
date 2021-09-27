@@ -32,13 +32,8 @@ mappings_dir: ../testing/mappings
 
 [CONFIGURATION]
 
-na_values=,#N/A,N/A,#N/A N/A,n/a,NA,<NA>,#NA,NULL,null,NaN,nan
-
 output_dir=${main_dir}/output
 output_file=result
-output_format=nquads
-
-infer_sql_datatypes=yes
 
 [GTFS]
 source_type: RDB
