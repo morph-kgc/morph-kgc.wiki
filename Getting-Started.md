@@ -26,7 +26,7 @@ Access the directory with the source code:
 cd morph-kgc
 ```
 
-Run the the main script passing the configuration file:
+Run the the main script providing the configuration file:
 ```
 python3 morph_kgc.py config.ini
 ```
