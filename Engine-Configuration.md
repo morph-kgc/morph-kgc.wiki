@@ -38,19 +38,19 @@ RDF serialization to use for output results.
 
 **`materialize_default_graph`**
 
-Whether to generate *rr:defaultGraph* when N-QUADS is selected as the output serialization option.
+Generate *rr:defaultGraph* when N-QUADS is selected as the output serialization option.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
 **`clean_output_dir`**
 
-Whether to remove everything from *output_dir* before starting with materialization.
+Remove everything from *output_dir* before starting with materialization.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _yes_
 
 **`only_printable_characters`**
 
-Whether to remove characters in the genarated RDF that are not printable.
+Remove characters in the genarated RDF that are not printable.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
@@ -65,7 +65,7 @@ Mapping partitioning algorithm to use. Mapping partitioning can also be disabled
 
 **`infer_sql_datatypes`**
 
-Whether to infer datatypes for relational databases. If a literal already has a datatype in the mapping, then the datatype will not be inferred. 
+Infer datatypes for relational databases. If a literal already has a datatype in the mapping, then the datatype will not be inferred. 
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _yes_
 
