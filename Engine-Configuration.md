@@ -51,10 +51,6 @@ RDF serialization to use for output results.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
-**`output_method`**
-
-NOT IMPLEMENTED. By graph, by data source, all in one file, by mapping partition, by RDF class
-
 ***
 
 ## MAPPINGS
