@@ -23,7 +23,7 @@ For instance, you can set _mappings_dir: ../testing/mappings_ so that _mapping_d
 
 ### Example config file
 
-Below is an example config file with one input relational source. In this case `GTFS` is the only data source section, but additional data sources can be considered by including more sections. [Here](https://github.com/oeg-upm/Morph-KGC/tree/main/examples) you can find additional config files examples that are more complete.
+Below is an example config file with one input relational source. In this case `DataSource1` is the only data source section, but additional data sources can be considered by including more sections. [Here](https://github.com/oeg-upm/Morph-KGC/tree/main/examples) you can find additional config files examples that are more complete.
 
 ```
 [DEFAULT]
@@ -35,9 +35,9 @@ mappings_dir: ../testing/mappings
 output_dir=${main_dir}/output
 output_file=result
 
-[GTFS]
-source_type: RDB
-mappings: ${mappings_dir}/rml_mappings.ttl
-db_url: mysql+pymysql://root:dba@localhost:3306/db_name
+[DataSource1]
+source_type=RDB
+mappings=/path/to/mapping/mapping_file.rml.ttl
+db_url=mysql+pymysql://root:root@localhost:3306/db_name
 ```
 
