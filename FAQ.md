@@ -1,2 +1,2 @@
-### Q: I have some question related to RML
-A: If you have any question regarding RML and its specification you can use pose them [here](https://github.com/kg-construct/rml-questions/discussions).
+### I have some question related to RML
+The best place to get your answer is at [Discussions for RML questions](https://github.com/kg-construct/rml-questions/discussions).
