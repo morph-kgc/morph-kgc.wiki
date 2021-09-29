@@ -13,3 +13,5 @@
 **[Academic Publications](https://github.com/oeg-upm/Morph-KGC/wiki/Academic-Publications)**
 
 **[License](https://github.com/oeg-upm/Morph-KGC/wiki/License)**
+
+**[FAQ](https://github.com/oeg-upm/Morph-KGC/wiki/FAQ)**
