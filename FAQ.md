@@ -8,4 +8,4 @@ Please, [open an issue](https://github.com/oeg-upm/Morph-KGC/issues/new?assignee
 You can! Morph-KGC is distributed under the _[Apache License 2.0](https://github.com/oeg-upm/Morph-KGC/blob/main/LICENSE)_ which allows  commercial use, modification, distribution, patent use and private use.
 
 #### I need commercial support
-You are welcome to [contact us](mailto:julian.arenas.guerrero@upm.es).
+You are welcome to [contact us](mailto:julian.arenas.guerrero@upm.es)!.
