@@ -67,7 +67,7 @@ Mapping partitioning algorithm to use. Mapping partitioning can also be disabled
 
 Infer datatypes for relational databases. If a literal already has a datatype in the mapping, then the datatype will not be inferred. 
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
-- Default value: _yes_
+- Default value: _no_
 
 ***
 
