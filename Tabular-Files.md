@@ -12,7 +12,7 @@ The tabular formats are [CSV](https://en.wikipedia.org/wiki/Comma-separated_valu
 
 Indicates the tabular data format. It is **optional** since it can also be specified within the mapping files with _rml:referenceFormulation_ (e.g. _rml:referenceFormulation ql:PARQUET_ to use PARQUET). If it is provided it will override the reference formulation provided in the mapping files.
 
-- Valid values: _CSV_, _TSV_, _PARQUET_, _FEATHER_, _ORC_, _STATA_, _SAS_, _SPSS_
+- Valid values: _CSV_, _TSV_, _EXCEL_, _PARQUET_, _FEATHER_, _ORC_, _STATA_, _SAS_, _SPSS_
 
 **`file_path`**
 
