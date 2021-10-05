@@ -34,7 +34,3 @@ python3 morph_kgc.py config.ini
 ## PyPi
 
 **Soon!**
-
-## Docker
-
-**Soon!**
