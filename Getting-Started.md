@@ -16,31 +16,28 @@ To run the engine you just need to execute the following:
 python3 -m morph_kgc config.ini
 ```
 
-Remember the you can find how to generate the config file [here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration).
+Remember that you can find how to generate the config file [here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration).
 
 ## From Source
+
+You can also grab the latest source code from this GitHub repository:
 
 Clone this repository:
 ```
 git clone https://github.com/oeg-upm/Morph-KGC.git
 ```
 
-Access the directory of the repository:
+Access the root directory of the repository:
 ```
 cd Morph-KGC
 ```
 
-Install the necessary libraries:
+Install Morph-KGC:
 ```
-pip3 install -r requirements.txt
-```
-
-Access the directory with the source code:
-```
-cd src/morph_kgc
+python3 setup.py install
 ```
 
-Run the the main script providing the configuration file:
+Finally, you can run the engine:
 ```
-python3 __main__.py config.ini
+python3 -m morph_kgc config.ini
 ```
