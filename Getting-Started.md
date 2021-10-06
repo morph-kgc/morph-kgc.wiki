@@ -4,6 +4,20 @@
 
 In the following we provide different options to run Morph-KGC. [Here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration) you can find out how to generate the configuration file. If you are using relational databases you may need to install additional libraries, check [here](https://github.com/oeg-upm/Morph-KGC/wiki/Relational-Databases). To run Morph-KGC you will need **Python 3.7 or higher**.
 
+## PyPi
+
+PyPi is the fastest way to install Morph-KGC:
+```
+pip install morph_kgc
+```
+
+To run the engine you just need to execute the following:
+```
+python3 -m morph_kgc config.ini
+```
+
+Remember the you can find how to generate the config file [here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration).
+
 ## From Source
 
 Clone this repository:
@@ -23,14 +37,10 @@ pip3 install -r requirements.txt
 
 Access the directory with the source code:
 ```
-cd morph-kgc
+cd src/morph_kgc
 ```
 
 Run the the main script providing the configuration file:
 ```
-python3 morph_kgc.py config.ini
+python3 __main__.py config.ini
 ```
-
-## PyPi
-
-**Soon!**
