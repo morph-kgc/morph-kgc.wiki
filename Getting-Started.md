@@ -20,9 +20,7 @@ Remember that you can find how to generate the configuration file [here](https:/
 
 ## From Source
 
-You can also grab the latest source code from this GitHub repository:
-
-Clone this repository:
+You can also grab the latest source code from this GitHub repository. Clone this repository:
 ```
 git clone https://github.com/oeg-upm/Morph-KGC.git
 ```
