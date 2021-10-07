@@ -8,15 +8,15 @@ In the following we provide different options to run Morph-KGC. [Here](https://g
 
 PyPi is the fastest way to install Morph-KGC:
 ```
-pip install morph_kgc
+pip install morph-kgc
 ```
 
 To run the engine you just need to execute the following:
 ```
-python3 -m morph_kgc config.ini
+python3 -m morph_kgc configuration.ini
 ```
 
-Remember that you can find how to generate the config file [here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration).
+Remember that you can find how to generate the configuration file [here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration).
 
 ## From Source
 
@@ -39,7 +39,7 @@ python3 setup.py install
 
 Finally, you can run the engine:
 ```
-python3 -m morph_kgc config.ini
+python3 -m morph_kgc configuration.ini
 ```
 
 ## Service
