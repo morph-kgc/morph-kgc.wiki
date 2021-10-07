@@ -37,7 +37,7 @@ output_file=result
 
 [DataSource1]
 source_type=RDB
-mappings=/path/to/mapping/mapping_file.rml.ttl
+mappings=${mappings_dir}/mapping_file.rml.ttl
 db_url=mysql+pymysql://root:root@localhost:3306/db_name
 ```
 
