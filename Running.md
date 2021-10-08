@@ -11,7 +11,7 @@ python3 -m morph_kgc path/to/configuration.ini
 
 ## Library
 
-Morph-KGC can be run as a library to generate an [RDFlib](https://rdflib.readthedocs.io/en/stable/) graph. To generate the RDF and load it in a RDFlib graph you just need to call `materialize` and provide the path to the configuration file as argument.
+Morph-KGC can be run as a library to generate an [RDFlib](https://rdflib.readthedocs.io/en/stable/) graph. To generate the RDF and load it in an RDFlib graph you just need to call `materialize` and provide the path to the configuration file as argument.
 
 ```python
 import morph_kgc
