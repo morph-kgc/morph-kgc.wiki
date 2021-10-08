@@ -5,7 +5,7 @@ In the following we provide different ways to run Morph-KGC. Installation is exp
 This is the best option in most use cases. It allows to use the entire power of Morph-KGC.
 
 To run the engine using the command line you just need to execute the following:
-```
+```bash
 python3 -m morph_kgc path/to/configuration.ini
 ```
 
