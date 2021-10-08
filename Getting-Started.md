@@ -7,7 +7,7 @@ In the following we provide different ways to run Morph-KGC. [Here](https://gith
 ## PyPi
 
 PyPi is the fastest way to install Morph-KGC:
-```
+```python
 pip install morph-kgc
 ```
 
