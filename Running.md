@@ -43,7 +43,7 @@ graph = morph_kgc.materialize(config)
 graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
 ```
 
-Running as a library is slower compared to command line since loading the RDF to RDFlib becomes a bottleneck. Keep in mind that there are some configuration parameters that are not taken into account in these option as those related to [output](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration#output).
+Running as a library is slower compared to command line since loading the RDF to RDFlib becomes a bottleneck. Note that there are some configuration parameters that are not taken into account in these option as those related to [output](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration#output).
 
 ## Service
 
