@@ -16,7 +16,7 @@ To run the engine you just need to execute the following:
 python3 -m morph_kgc configuration.ini
 ```
 
-Remember that you can find how to generate the configuration file [here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration). It is also possible to run Morph-KGC as a library with [RDFlib](https://rdflib.readthedocs.io/en/stable/):
+[Here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration) you can see how to generate the configuration file. It is also possible to run Morph-KGC as a library with [RDFlib](https://rdflib.readthedocs.io/en/stable/):
 
 ```
 import morph_kgc
