@@ -13,6 +13,7 @@ Welcome to the Morph-KGC wiki!
 - **[Data Sources](https://github.com/oeg-upm/Morph-KGC/wiki/Data-Source-Configuration)**
   - [Relational Databases](https://github.com/oeg-upm/Morph-KGC/wiki/Relational-Databases)
   - [Tabular Files](https://github.com/oeg-upm/Morph-KGC/wiki/Tabular-Files)
+  - Hierarchical files: [JSON](https://www.json.org/json-en.html), [XML](https://www.w3.org/TR/xml/).
 
 **[Tutorial](https://github.com/oeg-upm/Morph-KGC/wiki/Tutorial)**
 
