@@ -22,4 +22,4 @@ Specifies the **local** path or **URL** of the data file. It is **optional** sin
 ***
 
 
-CSV, TSV and XML support **compressed** files (gzip, bz2, zip, xz). Files are decompressed _on-the-fly_. Compression format is automatically inferred.
+CSV, TSV, XML and STATA support **compressed** files (gzip, bz2, zip, xz). Files are decompressed _on-the-fly_. Compression format is automatically inferred.
