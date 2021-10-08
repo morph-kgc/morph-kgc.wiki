@@ -12,7 +12,7 @@ pip install morph-kgc
 ```
 
 To run the engine you just need to execute the following:
-```
+```python
 python3 -m morph_kgc configuration.ini
 ```
 
@@ -46,12 +46,12 @@ cd Morph-KGC
 ```
 
 Install Morph-KGC:
-```
+```python
 python3 setup.py install
 ```
 
 Finally, you can run the engine:
-```
+```python
 python3 -m morph_kgc configuration.ini
 ```
 
