@@ -18,7 +18,7 @@ python3 -m morph_kgc configuration.ini
 
 [Here](https://github.com/oeg-upm/Morph-KGC/wiki/Configuration) you can see how to generate the configuration file. It is also possible to run Morph-KGC as a library with [RDFlib](https://rdflib.readthedocs.io/en/stable/):
 
-```
+```python
 import morph_kgc
 
 # generate the triples and load them to an RDFlib graph
@@ -26,6 +26,11 @@ graph = morph_kgc.materialize('/path/to/configuration.ini')
 
 # work with the graph
 graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
+
+# the configuration file can also be provided as a string
+config = """
+
+         """
 ```
 
 ## From Source
