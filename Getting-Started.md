@@ -26,11 +26,6 @@ graph = morph_kgc.materialize('/path/to/configuration.ini')
 
 # work with the graph
 graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
-
-# the configuration file can also be provided as a string
-config = """
-
-         """
 ```
 
 ## From Source
