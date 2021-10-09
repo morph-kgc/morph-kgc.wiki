@@ -27,7 +27,7 @@ Directory containing the output RDF files.
 
 **`output_file`**
 
-File to write the results to. If it is empty (no value) then an independent output file is generated for each of the mapping partitions used.
+File to write the results to. If it is empty (no value) then an independent output file is generated for each group of the mapping partition.
 - Default value: _result_
 
 **`output_format`**
