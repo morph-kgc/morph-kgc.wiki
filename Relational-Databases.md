@@ -40,10 +40,10 @@ To use Morph-KGC with [Oracle](https://www.oracle.com/database/) you may need so
 
 **`oracle_client_lib_dir`**
 
-This corresponds to the parameter *lib_dir* of function *[init_oracle_client](https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client)*. 
+This corresponds to the parameter *lib_dir* of *[init_oracle_client](https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client)*. 
 
 **`oracle_client_config_dir`**
 
-This corresponds to the parameter *config_dir* of function *[init_oracle_client](https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client)*. 
+This corresponds to the parameter *config_dir* of *[init_oracle_client](https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client)*. 
 
 ***
