@@ -2,7 +2,7 @@
 <img src="https://github.com/oeg-upm/morph-website/blob/master/morph-group/src/assets/logo.png" height="100" alt="morph">
 </p>
 
-The supported engines are [MySQL](https://www.mysql.com/), [PostgreSQL](https://www.postgresql.org/), [Oracle](https://www.oracle.com/database/), [Microsoft SQL Server](https://www.microsoft.com/sql-server), [MariaDB](https://mariadb.org/), [SQLite](https://www.sqlite.org/index.html). To use relational databases it is neccessary to first **install the DBAPI driver**. We recommend the following ones:
+The supported DBMSs are [MySQL](https://www.mysql.com/), [PostgreSQL](https://www.postgresql.org/), [Oracle](https://www.oracle.com/database/), [Microsoft SQL Server](https://www.microsoft.com/sql-server), [MariaDB](https://mariadb.org/), [SQLite](https://www.sqlite.org/index.html). To use relational databases it is neccessary to first **install the DBAPI driver**. We recommend the following ones:
 
 - MySQL: [PyMySQL](https://pypi.org/project/PyMySQL/).
 - PostgreSQL: [psycopg2](https://pypi.org/project/psycopg2/).
