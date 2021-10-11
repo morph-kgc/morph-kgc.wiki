@@ -19,4 +19,4 @@ To specify the mapping file(s) for the data source. There are three options for 
 
 ***
 
-Morph-KGC is **case sensitive** regarding **SQL identifiers**. This means that column, table and reference names in the mappings must be the same than in the data sources (no matter if the mapping uses [delimited identifiers](https://www.w3.org/2001/sw/rdb2rdf/r2rml/#dfn-sql-identifier)). This is because Morph-KGC uses enclosing characters for identifiers in the queries to avoid problems with reserved words.
+Morph-KGC is **case sensitive** regarding **SQL identifiers**. This means that column, table and reference names in the mappings must be the same than in the data sources (no matter if the mapping uses [delimited identifiers](https://www.w3.org/2001/sw/rdb2rdf/r2rml/#dfn-sql-identifier)).
