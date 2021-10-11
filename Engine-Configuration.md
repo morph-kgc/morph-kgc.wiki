@@ -102,7 +102,7 @@ If not provided, log messages will be redirected to stdout. If a file path is pr
 ***
 
 ## ORACLE
-To use Morph-KGC with Oracle you may need some additional parameters depending on your operating system. See [cx_Oracle Installation](https://cx-oracle.readthedocs.io/en/latest/user_guide/installation.html) to setup [Oracle Instant Client](https://www.oracle.com/database/technologies/instant-client/downloads.html). Check [cx_Oracle Initialization](https://cx-oracle.readthedocs.io/en/latest/user_guide/initialization.html) to see the different initialization options. Depending on the one selected you may need to provide addiditional parameters:
+To use Morph-KGC with Oracle, [Oracle Client](https://www.oracle.com/database/technologies/instant-client/downloads.html) libraries need to be loaded. To install these libraries see [cx_Oracle Installation](https://cx-oracle.readthedocs.io/en/latest/user_guide/installation.html). you may need some additional parameters depending on your operating system. To setup the initialization see [cx_Oracle Initialization](https://cx-oracle.readthedocs.io/en/latest/user_guide/initialization.html) and, depending of the initialization option you selected, provide the following parameters in Morph-KGC:
 
 ***
 
