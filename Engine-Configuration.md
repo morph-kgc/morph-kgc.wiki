@@ -108,11 +108,11 @@ To use Morph-KGC with Oracle you may need some additional parameters depending o
 
 **`oracle_client_lib_dir`**
 
-*lib_dir* directory specified in a call to *[cx_Oracle.init_oracle_client()]((https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client))*.
+*lib_dir* directory specified in a call to *[cx_Oracle.init_oracle_client()](https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client)*.
 
 
 **`oracle_client_config_dir`**
 
-*config_dir* directory specified in a call to *[cx_Oracle.init_oracle_client()]((https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client))*.
+*config_dir* directory specified in a call to *[cx_Oracle.init_oracle_client()](https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client)*.
 
 ***
