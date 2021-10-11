@@ -34,6 +34,6 @@ To indicate that the data source is a relational database. It is **optional**, s
 ***
 
 ## ORACLE
-To use Morph-KGC with Oracle you may need some additional parameters depending on your operating system. These parameters are provided in the `**configuration**` section in the configuration file and you can check them in [Oracle Configuration](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration#oracle).
+To use Morph-KGC with Oracle you may need some additional parameters depending on your operating system. These parameters are provided in the **`configuration`** section in the configuration file and you can check them in [Oracle Configuration](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration#oracle).
 
 ***
