@@ -36,6 +36,8 @@ To indicate that the data source is a relational database. It is **optional**, s
 ## ORACLE
 To use Morph-KGC with [Oracle](https://www.oracle.com/database/) you may need some additional parameters depending on your operating system. See [cx_Oracle Installation](https://cx-oracle.readthedocs.io/en/latest/user_guide/installation.html) to see how to install the DBMS properly. Depending on the installation option selected you may need to provide addiditional parameters in Morph-KGC to configura the [Oracle Instant Client](https://www.oracle.com/database/technologies/instant-client.html):
 
+***
+
 **`oracle_client_lib_dir`**
 
 This corresponds to the parameter *lib_dir* of function *[init_oracle_client](https://cx-oracle.readthedocs.io/en/latest/api_manual/module.html#cx_Oracle.init_oracle_client)*. 
