@@ -29,7 +29,7 @@ graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
 graph.serialize(destination='result.ttl', format='turtle')
 ```
 
-You can also provide the configuration file as an string:
+You can also provide the configuration file as a string:
 
 
 ```python
