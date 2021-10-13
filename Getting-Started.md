@@ -11,7 +11,7 @@ PyPi is the fastest way to install Morph-KGC:
 pip install morph-kgc
 ```
 
-To run the engine and generate the output RDF, you just need to execute the following:
+To run the engine and generate the output RDF you just need to execute the following:
 ```
 python3 -m morph_kgc configuration.ini
 ```
