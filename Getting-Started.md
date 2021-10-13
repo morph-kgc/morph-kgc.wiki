@@ -29,29 +29,6 @@ graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
 graph.serialize(destination='result.ttl', format='turtle')
 ```
 
-You can also provide the configuration file as a string:
-
-
-```python
-import morph_kgc
-
-config = '''
-            [CONFIGURATION]
-            # use default values
-
-            [DataSource1]
-            source_type=RDB
-            mappings=/path/to/mapping/mapping_file.rml.ttl
-            db_url=mysql+pymysql://user:password@localhost:3306/db_name
-'''
-
-# generate the triples and load them to an RDFlib graph
-graph = morph_kgc.materialize('/path/to/configuration.ini')
-
-# work with the graph
-graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
-```
-
 ## From Source
 
 You can also grab the latest source code from this GitHub repository. Clone this repository:
