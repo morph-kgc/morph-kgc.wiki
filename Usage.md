@@ -21,6 +21,7 @@ graph = morph_kgc.materialize('/path/to/configuration.ini')
 
 # work with the graph
 graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
+graph.serialize(destination='result.ttl', format='turtle')
 ```
 
 `materialize` also accepts the configuration file directly as a string:
