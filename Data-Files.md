@@ -15,12 +15,10 @@ They accept the following **optional parameters**:
 **`source_type`**
 
 Indicates the tabular data format. It is **optional** since it can also be specified within the mapping files with _rml:referenceFormulation_ (e.g. _rml:referenceFormulation ql:PARQUET_ to use PARQUET). If it is provided it will **override** the reference formulation provided in the mapping files.
-
 - Valid values: _CSV_, _TSV_, _EXCEL_, _PARQUET_, _FEATHER_, _ORC_, _STATA_, _SAS_, _SPSS_, _JSON_, _XML_
 - Default value: 
 
 **`file_path`**
-
 Specifies the **local** path or **URL** of the data file. It is **optional** since it can be provided within the mapping file with _rml:source_. If it is provided it will **override** the local path or URL provided in the mapping files.
 
 - Default value: 
