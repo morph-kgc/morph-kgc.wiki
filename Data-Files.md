@@ -20,7 +20,7 @@ Indicates the tabular data format. It is **optional** since it can also be speci
 
 **`file_path`**
 
-Specifies the **local** path or **URL** of the data file. It is **optional** since it can be provided within the mapping file with _rml:source_. If it is provided it will override the local path or URL provided in the mapping files.
+Specifies the **local** path or **URL** of the data file. It is **optional** since it can be provided within the mapping file with _rml:source_. If it is provided it will **override** the local path or URL provided in the mapping files.
 
 
 ***
