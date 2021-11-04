@@ -25,11 +25,6 @@ It is a URL that configures the database engine (username, password, hostname, d
 
 - Example: _dialect+driver://username:password@host:port/database_
 
-**`source_type`**
-
-To indicate that the data source is a relational database. It is **optional**, since by providing `db_url` Morph-KGC already assumes the data source type is _RDB_.
-
-- Valid value: _RDB_
 
 ***
 
