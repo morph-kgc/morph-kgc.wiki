@@ -13,7 +13,7 @@ The supported DBMSs are [MySQL](https://www.mysql.com/), [PostgreSQL](https://ww
 
 Morph-KGC relies on [SQLAlchemy](https://www.sqlalchemy.org/). Many DBAPI drivers are supported, you can check the full list [here](https://docs.sqlalchemy.org/en/14/dialects/index.html#included-dialects).
 
-The **additional parameters** are:
+The **additional parameter** to be provided is:
 
 
 ***
