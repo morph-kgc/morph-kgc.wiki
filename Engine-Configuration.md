@@ -40,7 +40,7 @@ RDF serialization to use for output results.
 
 Remove everything from *output_dir* before starting with materialization.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
-- Default value: _no_
+- Default value: _yes_
 
 **`only_printable_characters`**
 
