@@ -48,6 +48,12 @@ Remove characters in the genarated RDF that are not printable.
 - Valid values: _yes_, _no_, _true_, _false_, _on_, _off_, _1_, _0_
 - Default value: _no_
 
+**`safe_percent_encoding`**
+
+Set of ASCII characters that should not be percent encoded. The valid values are a list of values separated by commas (e.g. _:,/,+_). All characters are encoded by default.
+
+- Default value:
+
 ***
 
 ## MAPPINGS
