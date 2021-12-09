@@ -50,7 +50,7 @@ Remove characters in the genarated RDF that are not printable.
 
 **`safe_percent_encoding`**
 
-Set of ASCII characters that should not be percent encoded. The valid values are a list of values separated by commas (e.g. _:,/,+_). All characters are encoded by default.
+Set of ASCII characters that should not be percent encoded. The valid values are a list of values separated by commas (e.g. _:,/,+_). All characters are encoded by default. This functionality is provided by [urllib](https://docs.python.org/3/library/urllib.parse.html#urllib.parse.quote) 
 
 - Default value:
 
