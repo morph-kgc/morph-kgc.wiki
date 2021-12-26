@@ -13,7 +13,7 @@
 - Runs on Linux, Windows and macOS systems.
 - Compatible with Python 3.7 or higher.
 - Optimized to materialize large knowledge graphs.
-- Multiple configuration options.
+- Highly configurable.
 - Available under the [Apache License 2.0](https://github.com/oeg-upm/Morph-KGC/blob/main/LICENSE).
 
 ## Advanced
