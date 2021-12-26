@@ -32,7 +32,6 @@ import morph_kgc
 # configuration file
 config = """
             [DataSource1]
-            source_type=RDB
             mappings=/path/to/mapping/mapping_file.rml.ttl
             db_url=mysql+pymysql://user:password@localhost:3306/db_name
          """
