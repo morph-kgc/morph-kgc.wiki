@@ -31,7 +31,6 @@ main_dir: ../testing
 mappings_dir: ../testing/mappings
 
 [CONFIGURATION]
-
 output_dir=${main_dir}/output
 output_file=result
 
