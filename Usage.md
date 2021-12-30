@@ -44,7 +44,3 @@ graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
 ```
 
 Running as a library is slower compared to command line since loading the RDF to RDFlib becomes a bottleneck and it does not parallelize. Note that there are some configuration parameters that are not taken into account when using Morph-KGC as a library such as those related to [output](https://github.com/oeg-upm/Morph-KGC/wiki/Engine-Configuration#output).
-
-## Service
-
-Morph-KGC is also available as a service. At this moment, this option only allows CSV files as input data sources. Check the service [here](https://morph.oeg.fi.upm.es/demo/morph-kgc).
