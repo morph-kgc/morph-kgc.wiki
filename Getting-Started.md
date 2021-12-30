@@ -50,7 +50,3 @@ Finally, you can run the engine:
 ```
 python3 -m morph_kgc configuration.ini
 ```
-
-## Service
-
-Morph-KGC is also available as a service. At this moment, this option only allows CSV files as input data sources. Check the service [here](https://morph.oeg.fi.upm.es/demo/morph-kgc).
