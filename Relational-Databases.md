@@ -21,7 +21,7 @@ The **additional parameter** to be provided is:
 
 **`db_url`**
 
-It is a URL that configures the database engine (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create the datase URLs.
+It is a URL that configures the database engine (username, password, hostname, database name). See [here](https://docs.sqlalchemy.org/en/14/core/engines.html#database-urls) how to create the database URLs.
 
 - Example: _dialect+driver://username:password@host:port/database_
 
