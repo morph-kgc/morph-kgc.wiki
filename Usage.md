@@ -6,7 +6,7 @@ This is the best option in most use cases. It allows to use the entire power of 
 
 To run the engine using the command line you just need to execute the following:
 ```
-python3 -m morph_kgc path/to/configuration.ini
+python3 -m morph_kgc path/to/config.ini
 ```
 
 ## Library
@@ -17,7 +17,7 @@ Morph-KGC can be run as a library to generate an [RDFlib](https://rdflib.readthe
 import morph_kgc
 
 # generate the triples and load them to an RDFlib graph
-graph = morph_kgc.materialize('/path/to/configuration.ini')
+graph = morph_kgc.materialize('/path/to/config.ini')
 
 # work with the graph
 graph.query(' SELECT DISTINCT ?classes WHERE { ?s a ?classes } ')
