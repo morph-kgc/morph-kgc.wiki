@@ -43,7 +43,7 @@ cd Morph-KGC
 
 Install Morph-KGC:
 ```
-python3 setup.py install
+pip3 install .
 ```
 
 Finally, you can run the engine:
