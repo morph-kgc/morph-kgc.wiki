@@ -7,7 +7,7 @@ The supported DBMSs are [MySQL](https://www.mysql.com/), [PostgreSQL](https://ww
 - MySQL: [PyMySQL](https://pypi.org/project/PyMySQL/).
 - PostgreSQL: [psycopg2](https://pypi.org/project/psycopg2/).
 - Oracle: [cx-Oracle](https://pypi.org/project/cx-Oracle/).
-- Microsoft SQL Server: [pyodbc](https://pypi.org/project/pyodbc/).
+- Microsoft SQL Server: [pymssql](https://pypi.org/project/pymssql/).
 - MariaDB: [PyMySQL](https://pypi.org/project/PyMySQL/).
 - SQLite: does not need any additional DBAPI driver.
 
