@@ -1,1 +1,0 @@
-Copyright (C) 2020 - Present Julián Arenas-Guerrero | Universidad Politécnica de Madrid | __**[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**__
